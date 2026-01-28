@@ -8,6 +8,8 @@ Operational teams often receive high volumes of incoming requests through email,
 
 This project designs a lightweight AI-assisted workflow to **classify, route, and respond** to operational requests efficiently using rule-based logic combined with Large Language Models (LLMs).
 
+This design is based on my experience managing high-volume validation requests for the Intuit E-Store, where I identified the need for more structured, automated intake logic.
+
 ---
 
 ## 2. Problem Statement
